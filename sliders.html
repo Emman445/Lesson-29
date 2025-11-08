@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body> 
+    <center>
+        <section>
+            <img src="pexels-binyaminmellish-1396122.jpg" alt="" height="500" width="1200" class="myslides">
+            <img src="pexels-davidmcbee-1546166.jpg" alt="" height="500" width="1200" class="myslides">
+            <img src="pexels-expect-best-79873-323780.jpg" alt="" height="500" width="1200" class="myslides">
+            <img src="pexels-pixabay-259588.jpg" alt="" height="500" width="1200" class="myslides">
+            <img src="pexels-pixabay-280229.jpg" alt="" height="500" width="1200" class="myslides">
+        
+        </section>
+    </center>
+    
+    <script>
+        var myindex = 0;
+        carousel();
+
+        function carousel(){
+            var i;
+            var x = document.getElementsByClassName("myslides");
+            for (i  = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+                
+            }
+            myindex++;
+            if(myindex > x.length){myindex = 1}
+            x[myindex - 1].style.display = "block";
+            setTimeout(carousel , 3000)
+
+        }
+    </script>
+</body>
+</html>
